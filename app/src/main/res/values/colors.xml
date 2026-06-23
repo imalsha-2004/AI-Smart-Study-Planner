@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Premium 2026 Material Design 3 Palette -->
+    <color name="md_primary">#FF7C5CFC</color>
+    <color name="md_onPrimary">#FFFFFFFF</color>
+    <color name="md_primaryContainer">#FFEDE7FF</color>
+    <color name="md_onPrimaryContainer">#FF1D0C6B</color>
+    <color name="md_secondary">#FF625B71</color>
+    <color name="md_onSecondary">#FFFFFFFF</color>
+    <color name="md_secondaryContainer">#FFE8DEF8</color>
+    <color name="md_onSecondaryContainer">#FF1D192B</color>
+    <color name="md_tertiary">#FF7D5260</color>
+    <color name="md_onTertiary">#FFFFFFFF</color>
+    <color name="md_tertiaryContainer">#FFFFD8E4</color>
+    <color name="md_onTertiaryContainer">#FF31111D</color>
+    <color name="md_error">#FFB3261E</color>
+    <color name="md_onError">#FFFFFFFF</color>
+    <color name="md_errorContainer">#FFF9DEDC</color>
+    <color name="md_onErrorContainer">#FF410E0B</color>
+    <color name="md_background">#FFF8F6FA</color>
+    <color name="md_onBackground">#FF1C1B1F</color>
+    <color name="md_surface">#FFFEFBFF</color>
+    <color name="md_onSurface">#FF1C1B1F</color>
+    <color name="md_surfaceVariant">#FFF0EDF5</color>
+    <color name="md_onSurfaceVariant">#FF49454F</color>
+    <color name="md_outline">#FFD4D0DD</color>
+    <color name="md_outlineVariant">#FFCAC4D0</color>
+    <color name="md_inverseSurface">#FF313033</color>
+    <color name="md_inverseOnSurface">#FFF4EFF4</color>
+    <color name="md_inversePrimary">#FFD0BCFF</color>
+
+    <!-- Legacy Palette -->
+    <color name="background">@color/md_background</color>
+    <color name="surface">@color/md_surface</color>
+    <color name="surface_variant">@color/md_surfaceVariant</color>
+    <color name="splash_bg">@color/md_primary</color>
+    <color name="outline">@color/md_outline</color>
+    <color name="accent">@color/md_primary</color>
+    <color name="accent_dark">#FF5A52E0</color>
+    <color name="secondary">#FF4ECDC4</color>
+    <color name="text_primary">@color/md_onBackground</color>
+    <color name="text_secondary">@color/md_onSurfaceVariant</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="error">@color/md_error</color>
+    <color name="success">#FF2E7D32</color>
+    <color name="warning">#FFF9A825</color>
+    <color name="info">#FF1976D2</color>
+
+    <!-- Premium Gradient Cards -->
+    <color name="gradient_start">#FF7C5CFC</color>
+    <color name="gradient_mid">#FF5CA0FC</color>
+    <color name="gradient_end">#FF4ECDC4</color>
+    <color name="gradient_orange_start">#FFFF6B6B</color>
+    <color name="gradient_orange_end">#FFFFB347</color>
+    <color name="gradient_purple_start">#FF7C5CFC</color>
+    <color name="gradient_purple_end">#FFB47CFC</color>
+    <color name="gradient_green_start">#FF4ECDC4</color>
+    <color name="gradient_green_end">#FF44B09E</color>
+    <color name="gradient_blue_start">#FF5CA0FC</color>
+    <color name="gradient_blue_end">#FF7C5CFC</color>
+
+    <!-- Navigation -->
+    <color name="nav_color">@color/text_secondary</color>
+    <color name="nav_active">@color/md_primary</color>
+
+    <!-- Premium Glassmorphism -->
+    <color name="glass_tint">#E8FFFFFF</color>
+    <color name="glass_tint_dark">#CC1A1A2E</color>
+    <color name="glass_border">#33FFFFFF</color>
+    <color name="glass_border_dark">#33A0A0B0</color>
+    <color name="glass_shadow">#1A000000</color>
+    <color name="glass_shadow_deep">#33000000</color>
+    <color name="glass_highlight">#1AFFFFFF</color>
+
+    <!-- Timer -->
+    <color name="timer_active">#FF7C5CFC</color>
+    <color name="timer_pause">#FFFFB347</color>
+    <color name="timer_rest">#FF4ECDC4</color>
+
+    <!-- Progress -->
+    <color name="progress_track_light">#FFF0EDF5</color>
+    <color name="progress_indicator">@color/md_primary</color>
+
+    <!-- Overlay & Chrome -->
+    <color name="overlay">#66000000</color>
+    <color name="overlay_dark">#CC000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="chip_background">#FFF0EDF5</color>
+    <color name="divider">#FFF0EDF5</color>
+    <color name="rating_active">#FFFFB347</color>
+    <color name="rating_inactive">#FFF0EDF5</color>
+
+    <!-- Container States -->
+    <color name="success_container">#FFC8E6C9</color>
+    <color name="warning_container">#FFFFF9C4</color>
+    <color name="error_container">#FFFFCDD2</color>
+
+    <!-- Pomodoro -->
+    <color name="pomodoro_focus">#FF7C5CFC</color>
+    <color name="pomodoro_break">#FF4ECDC4</color>
+    <color name="pomodoro_custom">#FFFFB347</color>
+
+    <!-- Skeleton shimmer -->
+    <color name="skeleton_base">#FFF0EDF5</color>
+    <color name="skeleton_highlight">#FFF8F6FA</color>
+    <color name="shimmer_high">#33FFFFFF</color>
+</resources>

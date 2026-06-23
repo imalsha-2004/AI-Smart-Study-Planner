@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/assignment_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/spacing_md"
+    android:background="@drawable/bg_glass_card"
+    app:cardBackgroundColor="@color/transparent"
+    app:cardCornerRadius="@dimen/corner_large"
+    app:cardElevation="@dimen/card_elevation"
+    app:strokeColor="@color/glass_border"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_md">
+
+        <!-- Row 1: Priority, Title, Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/priority_indicator"
+                android:layout_width="4dp"
+                android:layout_height="40dp"
+                android:layout_marginEnd="@dimen/spacing_md"
+                android:background="@color/accent" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/assignment_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:maxLines="1"
+                    android:text="Title"
+                    android:textColor="@color/text_primary"
+                    android:textSize="@dimen/text_body_large"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/assignment_subject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xxs"
+                    android:text="Subject"
+                    android:textColor="@color/accent"
+                    android:textSize="@dimen/text_caption" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/attachment_icon"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:src="@drawable/ic_download"
+                android:tint="@color/text_secondary"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/assignment_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="@dimen/spacing_sm"
+                android:paddingVertical="@dimen/spacing_xxs"
+                android:text="@string/pending"
+                android:textColor="@color/warning"
+                android:textSize="@dimen/text_micro"
+                android:background="@drawable/bg_chip" />
+
+        </LinearLayout>
+
+        <!-- Row 2: Due Date -->
+        <TextView
+            android:id="@+id/assignment_due"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:text="@string/due_date"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_caption" />
+
+        <!-- Progress Bar -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/assignment_progress"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/progress_height_small"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:indeterminate="false"
+            app:indicatorColor="@color/accent"
+            app:trackColor="@color/progress_track_light" />
+
+        <!-- Actions Row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_sm"
+            android:gravity="end"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_complete"
+                android:layout_width="wrap_content"
+                android:layout_height="28dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:text="@string/mark_complete"
+                android:textAllCaps="false"
+                android:textSize="11sp"
+                app:cornerRadius="@dimen/corner_full"
+                app:backgroundTint="@color/success"
+                style="@style/Widget.Material3.Button.TonalButton" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_edit"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:src="@drawable/ic_edit"
+                app:icon="@drawable/ic_edit"
+                app:iconTint="@color/text_secondary"
+                app:backgroundTint="@color/surface_variant"
+                app:cornerRadius="@dimen/corner_full" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_delete"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginStart="@dimen/spacing_xs"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:src="@drawable/ic_delete"
+                app:icon="@drawable/ic_delete"
+                app:iconTint="@color/error"
+                app:backgroundTint="@color/surface_variant"
+                app:cornerRadius="@dimen/corner_full" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

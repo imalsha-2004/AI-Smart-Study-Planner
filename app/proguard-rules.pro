@@ -1,0 +1,5 @@
+-keepattributes *Annotation*
+-keepattributes SourceFile,LineNumberTable
+-keep class com.aistudyplanner.app.data.local.entity.** { *; }
+-keep class com.aistudyplanner.app.model.** { *; }
+-keep class com.google.gson.** { *; }

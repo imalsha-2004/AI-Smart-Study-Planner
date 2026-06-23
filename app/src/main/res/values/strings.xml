@@ -1,0 +1,297 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI Study Planner</string>
+    <string name="splash_tagline">Plan smarter, study better with AI</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">AI-Powered Planning</string>
+    <string name="onboarding_desc_1">Smart algorithms create personalized study schedules based on your subjects and deadlines</string>
+    <string name="onboarding_title_2">Focus Timer</string>
+    <string name="onboarding_desc_2">Pomodoro technique with adaptive intervals to maximize your concentration and retention</string>
+    <string name="onboarding_title_3">Voice Notes & AI Summaries</string>
+    <string name="onboarding_desc_3">Record lectures, get AI-powered summaries, and never miss important concepts</string>
+    <string name="onboarding_title_4">Track Everything</string>
+    <string name="onboarding_desc_4">Monitor your progress with beautiful analytics, streaks, and smart insights</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="welcome_back_subtitle">Glad to see you again! Let\'s continue learning.</string>
+    <string name="create_account">Create Account</string>
+    <string name="signup_subtitle">Start your smart study journey today</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="sign_in_with_google">Continue with Google</string>
+    <string name="or_continue_with">or continue with</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_dashboard">Home</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Dashboard -->
+    <string name="good_morning">Good Morning</string>
+    <string name="good_afternoon">Good Afternoon</string>
+    <string name="good_evening">Good Evening</string>
+    <string name="dashboard_subtitle">Let\'s make today productive</string>
+    <string name="today_overview">Today\'s Overview</string>
+    <string name="study_time_today">Study Time</string>
+    <string name="sessions_completed">Sessions</string>
+    <string name="tasks_pending">Tasks</string>
+    <string name="exams_upcoming">Exams</string>
+    <string name="today_min">min today</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="recent_sessions">Recent Sessions</string>
+    <string name="view_all">View All</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="start_timer">Start Timer</string>
+    <string name="add_note">Add Note</string>
+    <string name="view_analytics">View Analytics</string>
+
+    <!-- Planner -->
+    <string name="study_planner">Study Planner</string>
+    <string name="weekly_progress">Weekly Progress</string>
+    <string name="hours_this_week">%1$s hrs this week</string>
+    <string name="ai_generate">AI Generate</string>
+    <string name="ai_smart_schedule">AI Smart Schedule</string>
+    <string name="ai_schedule_desc">Let AI create your perfect study plan based on your subjects and deadlines</string>
+    <string name="generate_with_ai">Generate with AI</string>
+    <string name="todays_schedule">Today\'s Schedule</string>
+    <string name="no_schedule">No sessions planned today</string>
+    <string name="subjects_comma">Subjects (comma separated)</string>
+    <string name="hours_per_day">Hours per day</string>
+    <string name="efficient_study">e.g. Math, Physics</string>
+    <string name="hours_example">e.g. 4</string>
+    <string name="generate_timetable">Generate Timetable</string>
+
+    <!-- Focus Timer / Pomodoro -->
+    <string name="focus_timer">Focus Timer</string>
+    <string name="focus">Focus</string>
+    <string name="short_break">Short Break</string>
+    <string name="long_break">Long Break</string>
+    <string name="custom">Custom</string>
+    <string name="pomodoro_count">Pomodoro</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop</string>
+    <string name="session_complete">Session Complete!</string>
+    <string name="great_focus">Great focus session! Take a break.</string>
+    <string name="today_sessions">Today\'s Sessions</string>
+    <string name="no_sessions_today">No sessions yet. Start focusing!</string>
+    <string name="total_focus_time">Today\'s Focus Time</string>
+    <string name="today_pomodoros">Today\'s Pomodoros</string>
+    <string name="sessions_done">Sessions Done</string>
+    <string name="current_streak">Current Streak</string>
+    <string name="all_time_focus">All-Time Focus</string>
+    <string name="total_pomodoros">Total Pomodoros</string>
+    <string name="best_streak">Best Streak</string>
+    <string name="days">days</string>
+    <string name="custom_timer">Custom Timer</string>
+    <string name="custom_timer_desc">Set your preferred focus duration</string>
+    <string name="apply">Apply</string>
+
+    <!-- Notes -->
+    <string name="ai_notes">AI Notes</string>
+    <string name="search_notes">Search notesâ€¦</string>
+    <string name="add_note_title">Add Note</string>
+    <string name="voice_note">Voice Note</string>
+    <string name="note_title">Note Title</string>
+    <string name="note_subject">Subject</string>
+    <string name="note_content">Content</string>
+    <string name="save_note">Save Note</string>
+    <string name="no_notes">No notes yet</string>
+    <string name="voice_input_hint">Tap to speakâ€¦</string>
+    <string name="listening">Listeningâ€¦</string>
+    <string name="ai_summarize">Summarize with AI</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="notes_count">%1$d notes</string>
+
+    <!-- Assignments -->
+    <string name="assignments">Assignments</string>
+    <string name="add_assignment">Add Assignment</string>
+    <string name="assignment_title">Title</string>
+    <string name="assignment_desc">Description</string>
+    <string name="assignment_subject">Subject</string>
+    <string name="due_date">Due Date</string>
+    <string name="priority">Priority</string>
+    <string name="save_assignment">Save Assignment</string>
+    <string name="no_assignments">No assignments yet</string>
+    <string name="pending_count">%1$d pending</string>
+    <string name="overdue">Overdue!</string>
+    <string name="overdue_count">%1$d overdue</string>
+    <string name="due">Due</string>
+    <string name="high_priority">High Priority</string>
+    <string name="medium_priority">Medium</string>
+    <string name="low_priority">Low</string>
+    <string name="calendar_view">Calendar</string>
+    <string name="list_view">List</string>
+    <string name="all">All</string>
+    <string name="in_progress">In Progress</string>
+    <string name="edit_assignment">Edit Assignment</string>
+    <string name="attach_file">Attach File</string>
+    <string name="reminder_setting">Reminder</string>
+    <string name="set_reminder_time">Set Reminder</string>
+    <string name="mark_complete">Done</string>
+
+    <!-- Exams -->
+    <string name="exams">Exams</string>
+    <string name="exam_countdown">Exam Countdown</string>
+    <string name="add_exam">Add Exam</string>
+    <string name="exam_title">Exam Title</string>
+    <string name="exam_subject">Subject</string>
+    <string name="exam_duration">Duration (minutes)</string>
+    <string name="select_date">Select Date</string>
+    <string name="save_exam">Save Exam</string>
+    <string name="no_exams">No exams added yet</string>
+    <string name="days_until">%1$d days until</string>
+    <string name="hours_until">%1$d hours until</string>
+    <string name="days_left">days left</string>
+    <string name="remind_me">Remind me</string>
+    <string name="in_1_hour">1 hour before</string>
+    <string name="in_3_hours">3 hours before</string>
+    <string name="in_1_day">1 day before</string>
+    <string name="in_3_days">3 days before</string>
+    <string name="in_1_week">1 week before</string>
+    <string name="exam_overdue">Overdue!</string>
+    <string name="add_to_calendar">Add to Calendar</string>
+    <string name="edit_exam">Edit Exam</string>
+
+    <!-- Analytics -->
+    <string name="analytics">Analytics</string>
+    <string name="study_hours">Study Hours</string>
+    <string name="this_week">This Week</string>
+    <string name="this_month">This Month</string>
+    <string name="subject_breakdown">Subject Breakdown</string>
+    <string name="completion_rate">Completion Rate</string>
+    <string name="streak_days">Streak Days</string>
+    <string name="avg_session">Avg Session</string>
+    <string name="sessions">Sessions</string>
+    <string name="productivity">Productivity</string>
+    <string name="focus_analytics">Focus Analytics</string>
+    <string name="focus_today">Today\'s Focus</string>
+    <string name="pomodoros_today">Today\'s Pomodoros</string>
+    <string name="focus_total">Total Focus</string>
+    <string name="pomodoros_total">Total Pomodoros</string>
+    <string name="no_sessions">No sessions recorded</string>
+    <string name="hours_label">%1$s hrs</string>
+    <string name="minutes_label">%1$s min</string>
+    <string name="percent_label">%1$s%%</string>
+    <string name="mon">Mon</string>
+    <string name="tue">Tue</string>
+    <string name="wed">Wed</string>
+    <string name="thu">Thu</string>
+    <string name="fri">Fri</string>
+    <string name="sat">Sat</string>
+    <string name="sun">Sun</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="your_progress">Your Progress</string>
+    <string name="total_study_time">Total Study Time</string>
+    <string name="total_sessions">Total Sessions</string>
+    <string name="current_level">Current Level</string>
+    <string name="achievements">Achievements</string>
+    <string name="settings">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="notifications">Notifications</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="sinhala">à·ƒà·’à¶‚à·„à¶½</string>
+    <string name="export_data">Export Data</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="about">About</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="completed_tasks">Completed</string>
+    <string name="in_progress_tasks">In Progress</string>
+    <string name="view_assignments">View Assignments</string>
+    <string name="view_exams">View Exams</string>
+
+    <!-- Reminder System -->
+    <string name="study_reminders">Study Reminders</string>
+    <string name="add_reminder">Add Reminder</string>
+    <string name="reminder_title">Reminder Title</string>
+    <string name="reminder_message">Reminder Message</string>
+    <string name="your_reminders">Your Reminders</string>
+    <string name="no_reminders">No reminders yet. Tap + to add one.</string>
+    <string name="reminder_history">Reminder History</string>
+    <string name="no_history">No history yet</string>
+    <string name="select_time">Select Time</string>
+    <string name="repeat">Repeat</string>
+    <string name="no_repeat">None</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+    <string name="category">Category</string>
+    <string name="study">Study</string>
+    <string name="break_">Break</string>
+    <string name="review">Review</string>
+    <string name="exam">Exam</string>
+    <string name="custom_category">Custom</string>
+    <string name="snooze_10min">Snooze 10 min</string>
+    <string name="snooze_30min">Snooze 30 min</string>
+    <string name="snooze_1hr">Snooze 1 hour</string>
+    <string name="dismiss">Dismiss</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="confirm">Confirm</string>
+    <string name="no_data">No data available</string>
+    <string name="loading">Loadingâ€¦</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="retry">Retry</string>
+    <string name="search">Search</string>
+    <string name="points">pts</string>
+
+    <!-- Auth -->
+    <string name="remember_me">Remember me</string>
+    <string name="signing_in">Signing inâ€¦</string>
+    <string name="creating_account">Creating accountâ€¦</string>
+    <string name="sending_reset_link">Sending reset linkâ€¦</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="reset_password_title">Reset Password</string>
+    <string name="reset_password_subtitle">Enter your email and we\'ll send you a reset link</string>
+    <string name="reset_link_sent">Reset link sent! Check your email.</string>
+    <string name="redirecting_to_login">Redirecting to loginâ€¦</string>
+    <string name="password_hint">Use 8+ characters with upper, lower, digit, and special char</string>
+    <string name="password_strength_weak">Weak</string>
+    <string name="password_strength_fair">Fair</string>
+    <string name="password_strength_strong">Strong</string>
+    <string name="password_strength_very_strong">Very Strong</string>
+    <!-- AI Summarizer -->
+    <string name="summary_label">Summary</string>
+    <string name="bullet_points_label">Bullet Points</string>
+    <string name="key_points_label">Key Points</string>
+    <string name="clear">Clear</string>
+
+
+    <!-- Premium UI -->
+    <string name="loading_sessions">Loading your progress…</string>
+    <string name="good_morning_subtitle">Ready to achieve great things today</string>
+    <string name="good_afternoon_subtitle">Keep the momentum going</string>
+    <string name="good_evening_subtitle">Wind down with some light study</string>
+    <string name="streak_label">Day Streak</string>
+    <string name="focus_score">Focus Score</string>
+
+    <!-- Font Cert -->
+    <string name="font_cert_1">MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM0MzZaFw0zNTA5MDEyMzM0MzZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAOLtAfpfY0J9w93w3PwS8ueG8o1pJAg2PNjh+ECxJkcHlt0PYmY7Vl9+3J8qPtBw4LFxR10uJqsmFNOMH6YLfpCWq2DN0G03BpYal6txeQMYopHhQbBgR1nPRvQ5uQV3tPxp3kNX9QHCVw3RM9lS9RFI2UEGJdvANmT3AMQ0kNCb1VqFJvGQNifjUaOG14rHhEnAYSioYtdIMdhwMKW2j7y9eLUn1YhY9ABNqOx2XLOTlQNpUZpFoEF5kMEcGGnuGILHVUxhq96QClIutJDoo0WCG/LxqK3eVRFLbXMBSCa4cqkASNF2kh6nHZ0A5Mx9cAM5dYT7fl2T66m/h6Y1dMCAwEAAaOCAX4wggF6MB0GA1UdDgQWBBQ6IG3PNyc3YwHCfTfyZBjMZKtJkzCCAUQGA1UdIwSCATswggE3gBQ6IG3PNyc3YwHCfTfyZBjMZKtJk6GBmqSBlzCBlDELMAkGA1UEBhMCVVMxEzARBgNVBAgTCkNhbGlmb3JuaWExFjAUBgNVBAcTDU1vdW50YWluIFZpZXcxEDAOBgNVBAoTB0FuZHJvaWQxEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWQxIjAgBgkqhkiG9w0BCQEWE2FuZHJvaWRAYW5kcm9pZC5jb22CCQDVhbhsfdNO9TAMBgNVHRMEBTADAQH/MB0GA1UdJQQWMBQGCCsGAQUFBwMCBggrBgEFBQcDATALBgNVHQ8EBAMCAaQwRgYDVR0fBD8wPTA7oDmgN4Y1aHR0cDovL2FuZHJvaWQuY29tL2VuL9GTAmh0dHBzOi8vd3d3LmFuZHJvaWQuY29tL2VuLzANBgkqhkiG9w0BAQQFAAOCAQEAL9Drw2GVM2d7M5CkZ7xG6YP3NtOq0hTzYcgEVSIFMnPjMUMK7E0rNoxi3bULSv7r1RMgjJbX9il7JX6fI84P5GJhBMZKzF2nR7FI1Ec8+EyCSy/5lJX/J62jFLuUhy7vamIVCHTDFhcl1v5t/KmZULs73ac5YB1M0NGhtSEFywOAzl0/CqnBNGqg2CLmhbkLqv3MPCWUg0qqz+7TAMFEN0QRaUB1j3I0TQBp5H3AosrM+qqF6nMeV3OFb2tKhlkBHlqNq6P6WPv16/2NH/4o4XJ7xt7X+aF0f0H8CjvZ3xJDK7qxpXG0j8WxRW/MRMb46QHGgZ3Qi0teN6iGmw==</string>
+</resources>
+

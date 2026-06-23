@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/dialog_padding">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="@dimen/icon_large"
+            android:layout_height="@dimen/icon_large"
+            android:src="@drawable/ic_book"
+            android:tint="@color/error" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:text="@string/add_exam"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Exam Title -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/exam_title_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:hint="@string/exam_title"
+        app:boxCornerRadiusEnd="@dimen/corner_medium"
+        app:boxCornerRadiusStart="@dimen/corner_medium"
+        app:boxStrokeColor="@color/accent"
+        app:hintTextColor="@color/text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/exam_title_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Subject -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/exam_subject_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:hint="@string/exam_subject"
+        app:boxCornerRadiusEnd="@dimen/corner_medium"
+        app:boxCornerRadiusStart="@dimen/corner_medium"
+        app:boxStrokeColor="@color/accent"
+        app:hintTextColor="@color/text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/exam_subject_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Priority Chips -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="@string/priority"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/priority_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/priority_low"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/low_priority"
+            app:chipBackgroundColor="@color/success_container"
+            app:chipIcon="@drawable/ic_arrow_downward"
+            app:chipIconTint="@color/success" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/priority_medium"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:checkable="true"
+            android:text="@string/medium_priority"
+            app:chipBackgroundColor="@color/warning_container"
+            app:chipIcon="@drawable/ic_remove"
+            app:chipIconTint="@color/warning" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/priority_high"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/high_priority"
+            app:chipBackgroundColor="@color/error_container"
+            app:chipIcon="@drawable/ic_arrow_upward"
+            app:chipIconTint="@color/error" />
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Reminder Chips -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="@string/remind_me"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_body"
+        android:textStyle="bold" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/reminder_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_sm"
+        app:singleSelection="true"
+        app:selectionRequired="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/reminder_1h"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/in_1_hour" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/reminder_3h"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/in_3_hours" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/reminder_1d"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:checkable="true"
+            android:text="@string/in_1_day" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/reminder_3d"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/in_3_days" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/reminder_1w"
+            style="@style/Widget.Material3.Chip.Assist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checkable="true"
+            android:text="@string/in_1_week" />
+
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Duration -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/exam_duration_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:hint="@string/exam_duration"
+        app:boxCornerRadiusEnd="@dimen/corner_medium"
+        app:boxCornerRadiusStart="@dimen/corner_medium"
+        app:boxStrokeColor="@color/accent"
+        app:endIconMode="clear_text"
+        app:hintTextColor="@color/text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/exam_duration_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:textColor="@color/text_primary" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Date Picker Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/date_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/select_date"
+        android:textAllCaps="false"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_body"
+        app:backgroundTint="@color/surface_variant"
+        app:cornerRadius="@dimen/corner_medium"
+        app:icon="@drawable/ic_calendar"
+        app:iconTint="@color/text_secondary" />
+
+    <!-- Save Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/save_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/save_exam"
+        android:textAllCaps="false"
+        android:textSize="@dimen/text_body_large"
+        app:cornerRadius="@dimen/corner_medium" />
+
+</LinearLayout>

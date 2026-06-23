@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="@dimen/dialog_padding">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="@dimen/icon_large"
+            android:layout_height="@dimen/icon_large"
+            android:src="@drawable/ic_notes"
+            android:tint="@color/accent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/spacing_md"
+            android:text="@string/add_note_title"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Note Title -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/note_title_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xl"
+        android:hint="@string/note_title"
+        app:boxCornerRadiusEnd="@dimen/corner_medium"
+        app:boxCornerRadiusStart="@dimen/corner_medium"
+        app:boxStrokeColor="@color/accent"
+        app:hintTextColor="@color/text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/note_title_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Subject -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/note_subject_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:hint="@string/note_subject"
+        app:boxCornerRadiusEnd="@dimen/corner_medium"
+        app:boxCornerRadiusStart="@dimen/corner_medium"
+        app:boxStrokeColor="@color/accent"
+        app:hintTextColor="@color/text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/note_subject_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_primary" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Content -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/note_content_layout"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:hint="@string/note_content"
+        app:boxCornerRadiusEnd="@dimen/corner_medium"
+        app:boxCornerRadiusStart="@dimen/corner_medium"
+        app:boxStrokeColor="@color/accent"
+        app:hintTextColor="@color/text_secondary">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/note_content_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:inputType="textMultiLine"
+            android:minLines="4"
+            android:textColor="@color/text_primary" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Voice Note Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/voice_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/voice_note"
+        android:textAllCaps="false"
+        android:textColor="@color/accent"
+        android:textSize="@dimen/text_body"
+        app:backgroundTint="@color/surface_variant"
+        app:cornerRadius="@dimen/corner_medium"
+        app:icon="@drawable/ic_mic"
+        app:iconTint="@color/accent" />
+
+    <!-- Save Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/save_btn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:text="@string/save_note"
+        android:textAllCaps="false"
+        android:textSize="@dimen/text_body_large"
+        app:cornerRadius="@dimen/corner_medium"
+        app:icon="@drawable/ic_check"
+        app:iconGravity="textStart" />
+
+</LinearLayout>

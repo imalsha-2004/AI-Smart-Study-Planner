@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/onboard_lottie"
+        android:layout_width="@dimen/icon_onboarding"
+        android:layout_height="@dimen/icon_onboarding"
+        android:importantForAccessibility="no"
+        android:translationY="-20dp"
+        app:lottie_autoPlay="false"
+        app:lottie_loop="false"
+        app:layout_constraintBottom_toTopOf="@+id/onboard_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVerticalChainGap="0dp"
+        android:layout_marginTop="@dimen/spacing_giant" />
+
+    <ImageView
+        android:id="@+id/onboard_image"
+        android:layout_width="@dimen/icon_onboarding"
+        android:layout_height="@dimen/icon_onboarding"
+        android:importantForAccessibility="no"
+        android:visibility="gone"
+        android:translationY="-20dp"
+        app:layout_constraintBottom_toTopOf="@+id/onboard_title"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVerticalChainGap="0dp"
+        android:layout_marginTop="@dimen/spacing_giant" />
+
+    <TextView
+        android:id="@+id/onboard_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textColor="@color/text_primary"
+        android:textSize="@dimen/text_title"
+        android:textStyle="bold"
+        android:letterSpacing="0.02"
+        android:lineSpacingExtra="4dp"
+        android:paddingHorizontal="@dimen/spacing_lg"
+        app:layout_constraintBottom_toTopOf="@+id/onboard_desc"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onboard_lottie"
+        app:layout_constraintVerticalChainGap="@dimen/spacing_xl" />
+
+    <TextView
+        android:id="@+id/onboard_desc"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:lineSpacingExtra="8dp"
+        android:textColor="@color/text_secondary"
+        android:textSize="@dimen/text_body_large"
+        android:paddingHorizontal="@dimen/spacing_xxxl"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/onboard_title"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:layout_marginBottom="120dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

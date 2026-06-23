@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF0D0D1A</color>
+    <color name="surface">#FF1A1A2E</color>
+    <color name="surface_variant">#FF2A2A4A</color>
+    <color name="splash_bg">#FF0D0D1A</color>
+    <color name="outline">#FF2A2A4A</color>
+    <color name="accent">#FF7C5CFC</color>
+    <color name="accent_dark">#FF5A52E0</color>
+    <color name="secondary">#FF4ECDC4</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0C3</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="error">#FFFF6B6B</color>
+    <color name="success">#FF4ECDC4</color>
+    <color name="warning">#FFFFB347</color>
+    <color name="info">#FF5CA0FC</color>
+
+    <color name="gradient_start">#FF7C5CFC</color>
+    <color name="gradient_mid">#FF5CA0FC</color>
+    <color name="gradient_end">#FF4ECDC4</color>
+    <color name="gradient_orange_start">#FFFF6B6B</color>
+    <color name="gradient_orange_end">#FFFFB347</color>
+    <color name="gradient_purple_start">#FF7C5CFC</color>
+    <color name="gradient_purple_end">#FFB47CFC</color>
+    <color name="gradient_green_start">#FF4ECDC4</color>
+    <color name="gradient_green_end">#FF44B09E</color>
+    <color name="gradient_blue_start">#FF5CA0FC</color>
+    <color name="gradient_blue_end">#FF7C5CFC</color>
+
+    <color name="nav_color">@color/text_secondary</color>
+    <color name="nav_active">@color/accent</color>
+
+    <color name="glass_tint">#CC1A1A2E</color>
+    <color name="glass_tint_dark">#801A1A2E</color>
+    <color name="glass_border">#33A0A0B0</color>
+    <color name="glass_border_dark">#33A0A0B0</color>
+    <color name="glass_shadow">#33000000</color>
+    <color name="glass_shadow_deep">#55000000</color>
+    <color name="glass_highlight">#0DFFFFFF</color>
+
+    <color name="timer_active">#FF7C5CFC</color>
+    <color name="timer_pause">#FFFFB347</color>
+    <color name="timer_rest">#FF4ECDC4</color>
+
+    <color name="progress_track_light">#FF2A2A4A</color>
+    <color name="progress_indicator">@color/accent</color>
+
+    <color name="overlay">#99000000</color>
+    <color name="overlay_dark">#CC000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="chip_background">#FF2A2A4A</color>
+    <color name="divider">#FF2A2A4A</color>
+    <color name="rating_active">#FFFFB347</color>
+    <color name="rating_inactive">#FF2A2A4A</color>
+
+    <color name="success_container">#FF1B5E20</color>
+    <color name="warning_container">#FFF57F17</color>
+    <color name="error_container">#FFC62828</color>
+
+    <color name="pomodoro_focus">#FF7C5CFC</color>
+    <color name="pomodoro_break">#FF4ECDC4</color>
+    <color name="pomodoro_custom">#FFFFB347</color>
+
+    <color name="skeleton_base">#FF2A2A4A</color>
+    <color name="skeleton_highlight">#FF3A3A5A</color>
+    <color name="shimmer_high">#33000000</color>
+</resources>
